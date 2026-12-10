@@ -62,6 +62,7 @@
         "drupal/real_aes": "^2.6",
         "drupal/recipe_installer_kit": "^1-alpha3@alpha",
         "drupal/remove_reset_password": "^1.0",
+        "drupal/scheduler": "^2.3",
         "drupal/session_limit": "^3.0",
         "drupal/session_management": "^1.2",
         "drupal/simple_menu_icons": "^3.1",
