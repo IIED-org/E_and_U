@@ -21,6 +21,7 @@
         "drupal/backup_migrate": "^5.1",
         "drupal/captcha": "^2.0",
         "drupal/clamav": "^2.1",
+        "drupal/coffee": "^2.0",
         "drupal/computed_field": "^4.0",
         "drupal/config_split": "^2.0",
         "drupal/core-composer-scaffold": "^11.1.4",
