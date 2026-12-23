@@ -6,7 +6,7 @@ dependencies:
     - block_content.type.about_e_and_u_home_page
     - field.field.block_content.about_e_and_u_home_page.body
   module:
-    - text
+    - text_with_summary
 id: block_content.about_e_and_u_home_page.default
 targetEntityType: block_content
 bundle: about_e_and_u_home_page

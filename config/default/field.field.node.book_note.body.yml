@@ -6,7 +6,7 @@ dependencies:
     - field.storage.node.body
     - node.type.book_note
   module:
-    - text
+    - text_with_summary
 id: node.book_note.body
 field_name: body
 entity_type: node

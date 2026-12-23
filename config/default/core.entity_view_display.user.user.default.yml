@@ -25,6 +25,11 @@ content:
     third_party_settings: {  }
     weight: 0
     region: content
+  masquerade:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 50
+    region: content
   member_for:
     settings: {  }
     third_party_settings: {  }
@@ -46,6 +51,7 @@ content:
     weight: 6
     region: content
 hidden:
+  created: true
   field_flickr_tags: true
   field_last_password_reset: true
   field_password_expiration: true

@@ -20,7 +20,7 @@ dependencies:
     - media_library
     - path
     - publication_date
-    - text
+    - text_with_summary
 id: node.article.default
 targetEntityType: node
 bundle: article

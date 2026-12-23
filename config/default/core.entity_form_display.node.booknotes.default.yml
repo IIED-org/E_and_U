@@ -27,12 +27,11 @@ dependencies:
     - node.type.booknotes
   module:
     - comment
-    - content_moderation
     - field_token_value
     - focal_point
     - path
     - publication_date
-    - text
+    - text_with_summary
 id: node.booknotes.default
 targetEntityType: node
 bundle: booknotes

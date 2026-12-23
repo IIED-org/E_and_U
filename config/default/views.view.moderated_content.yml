@@ -2,10 +2,7 @@ uuid: 06ec9afb-da8c-4095-b71f-eb2fb5769261
 langcode: en
 status: true
 dependencies:
-  config:
-    - workflows.workflow.basic_editorial
   module:
-    - content_moderation
     - node
     - user
   enforced:
@@ -817,8 +814,7 @@ display:
         - url.query_args
         - 'user.node_grants:view'
         - user.permissions
-      tags:
-        - 'config:workflow_list'
+      tags: {  }
   moderated_content:
     id: moderated_content
     display_title: 'Moderated content'
@@ -837,5 +833,4 @@ display:
         - url.query_args
         - 'user.node_grants:view'
         - user.permissions
-      tags:
-        - 'config:workflow_list'
+      tags: {  }

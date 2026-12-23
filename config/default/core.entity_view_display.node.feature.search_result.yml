@@ -16,7 +16,7 @@ dependencies:
     - field.field.node.feature.taxonomy_vocabulary_15
     - node.type.feature
   module:
-    - text
+    - text_with_summary
     - user
 id: node.feature.search_result
 targetEntityType: node

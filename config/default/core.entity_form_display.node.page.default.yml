@@ -25,7 +25,9 @@ dependencies:
     - comment
     - media_library
     - path
+    - publication_date
     - text
+    - text_with_summary
 _core:
   default_config_hash: cv3vrBO5FThyOybHSBKigkVK5IOoRQ0kMGg8hkQ7Cb4
 id: node.page.default
@@ -121,8 +123,24 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  published_at:
+    type: publication_date_timestamp
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   scheduler_settings:
     weight: 18
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  simple_sitemap:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  simple_sitemap_index_now:
+    weight: 130
     region: content
     settings: {  }
     third_party_settings: {  }

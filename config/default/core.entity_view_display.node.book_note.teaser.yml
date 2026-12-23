@@ -24,7 +24,7 @@ dependencies:
     - field.field.node.book_note.layout_builder__layout
     - node.type.book_note
   module:
-    - text
+    - text_with_summary
     - user
 id: node.book_note.teaser
 targetEntityType: node
