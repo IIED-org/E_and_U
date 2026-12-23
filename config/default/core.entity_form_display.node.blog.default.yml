@@ -16,16 +16,15 @@ dependencies:
     - field.field.node.blog.field_url
     - field.field.node.blog.taxonomy_vocabulary_15
     - node.type.blog
-    - workflows.workflow.basic_editorial
   module:
     - comment
-    - content_moderation
     - datetime
     - media_library
     - path
     - publication_date
     - scheduler
     - text
+    - text_with_summary
 _core:
   default_config_hash: hoGNoqblKw8LUx_T31z44Fd7fbcEawNacomx7uZ73jU
 id: node.blog.default

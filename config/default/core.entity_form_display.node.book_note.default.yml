@@ -29,6 +29,7 @@ dependencies:
     - path
     - publication_date
     - text
+    - text_with_summary
 id: node.book_note.default
 targetEntityType: node
 bundle: book_note

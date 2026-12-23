@@ -26,7 +26,7 @@ dependencies:
     - field.field.node.booknotes.taxonomy_vocabulary_15
     - node.type.booknotes
   module:
-    - text
+    - text_with_summary
     - user
 id: node.booknotes.teaser
 targetEntityType: node
